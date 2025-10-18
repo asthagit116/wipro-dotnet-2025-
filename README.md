@@ -1,4 +1,4 @@
-# Wipro-DotNet-Main: FY25-26 Training
+# Wipro-DotNet: 25-26 Training
 
 ## 🚀 Project Overview
 
