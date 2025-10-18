@@ -2,8 +2,7 @@
 
 ## 🚀 Project Overview
 
-This repository holds all the **source code, projects, and exercises** completed for the **DotNet/C# module** of the Wipro TalentNext training program (FY25-26). It serves as a comprehensive record of the learning path, starting from C# fundamentals to advanced topics like Generics and basic Windows Forms applications.
-
+This repository holds all the source code, projects, and exercises completed for the DotNet/C# module of the Wipro TalentNext training program. It serves as a comprehensive record of the learning path, starting from C# fundamentals to advanced topics.
 ---
 
 ## 📚 Module Content and Topics
